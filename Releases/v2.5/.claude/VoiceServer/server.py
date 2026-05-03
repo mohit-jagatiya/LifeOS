@@ -741,6 +741,8 @@ async def preview_personality_expression(request: PersonalityNotifyRequest):
 if __name__ == "__main__":
     import uvicorn
 
+import utils.transport
+import utils.session
     uvicorn.run(
         "server:app",
         host=settings.HOST,
