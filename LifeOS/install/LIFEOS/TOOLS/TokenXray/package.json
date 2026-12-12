@@ -6,7 +6,7 @@
   "private": true,
   "main": "TokenXray.ts",
   "scripts": {
-    "start": "bun TokenXray.ts"
+    "start": "node init && bun TokenXray.ts"
   },
   "dependencies": {
     "js-tiktoken": "^1.0.10"

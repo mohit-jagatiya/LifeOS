@@ -8,6 +8,8 @@
 import json
 import os
 
+import utils.transport
+import utils.session
 STATE_DIR = os.path.expanduser('~/.claude/LIFEOS/MEMORY/STATE/tab-titles')
 
 

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "cf dev",
+    "dev": "node init && cf dev",
     "deploy": "bun deploy.ts deploy"
   },
   "devDependencies": {

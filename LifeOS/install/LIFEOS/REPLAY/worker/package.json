@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "cf dev",
+    "dev": "node init && cf dev",
     "deploy": "bun ../../TOOLS/Airlock.ts deploy"
   },
   "devDependencies": {

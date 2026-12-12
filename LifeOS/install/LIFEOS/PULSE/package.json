@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "bun run pulse.ts",
+    "start": "node init && bun run pulse.ts",
     "install-service": "bash manage.sh install",
     "status": "bash manage.sh status"
   },
